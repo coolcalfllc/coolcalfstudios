@@ -4,38 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deep Driller | Cool Calf Studios</title>
-<meta name="description" content="Deep Driller: dig deep, haul ore, upgrade your pod. Coming soon to iPhone.">
+<meta name="claude:search" content="Home page for Deep Driller, a mobile mining game from Cool Calf Studios. Shows the game's wordmark over layers of earth, a drawing of the drill pod, three screenshots, the crew with a line about each, and a support section. Dark brown underground look with bright amber accents and hazard stripes.">
+<meta name="description" content="Deep Driller: dig 4 km down, haul your ore home and upgrade your rig. A Cool Calf Studios game, coming soon to iPhone.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="dd.css">
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="../" aria-label="Cool Calf Studios home"><img src="../img/calf.svg" alt=""><span class="wordmark"><b>COOL CALF</b><i>STUDIOS</i></span></a>
-  <nav><a class="keep" href="../deep-driller/">Deep Driller</a><a href="../#contact">Contact</a><a href="../privacy/">Privacy</a></nav>
+<header class="bar"><div class="in">
+  <a class="mini" href="./">DEEP DRILLER</a>
+  <nav><a href="#play">The game</a><a href="#crew">The crew</a><a href="#support">Support</a><a class="home" href="../"><img src="../img/calf-sticker.svg" alt="">Cool Calf Studios</a></nav>
 </div></header>
-<div class="hero"><div class="wrap">
+
+<section class="hero"><div class="in">
   <div>
-    <span class="cc-label badge">Coming soon to iPhone</span>
-    <h1>Deep Driller</h1>
-    <p>Dig 4 km down. Haul it home. Go deeper.</p>
-    <a class="cc-button" href="mailto:support@coolcalfstudios.com">Get in touch</a>
+    <span class="soon">Coming soon to iPhone</span>
+    <h1 class="word">DEEP<br>DRILLER</h1>
+    <p class="tag">Dig 4 km down. Haul it home. Go deeper.</p>
+    <span class="store" title="The App Store link goes here once the listing is live">App Store · coming soon</span>
   </div>
-</div></div>
-<main class="wrap">
-  <div class="feature"><img src="../img/deep-driller-cast.png" alt="Characters from Deep Driller"></div>
-  <section>
-    <span class="cc-label">The game</span>
-    <h2>About Deep Driller</h2>
-    <p>Pilot your drill pod down through layer after layer of rock. Dig up ore and gems, then head back to town before your fuel runs dry. Sell your haul, repair your hull and upgrade your pod so the next run goes deeper.</p>
-    <p>Along the way you'll hear from a radio operator on the surface, trade with the town's shopkeepers, and find a few surprises buried in the rock.</p>
-    <span class="cc-label">Support</span>
-    <h2>Need help?</h2>
-    <p>Found a bug or have a question? Email <a href="mailto:support@coolcalfstudios.com">support@coolcalfstudios.com</a>. Read our <a href="../privacy/">privacy policy</a>.</p>
-  </section>
-</main>
-<footer><div class="wrap">
-  <a class="brand" href="../"><img src="../img/calf.svg" alt="" style="height:36px"><span class="wordmark"><b>COOL CALF</b><i>STUDIOS</i></span></a>
-  <div class="links"><a href="../deep-driller/">Deep Driller</a><a href="../privacy/">Privacy</a><a href="mailto:support@coolcalfstudios.com">Support</a></div>
+  <svg viewBox="0 0 400 320" role="img" aria-label="The drill pod digging down through layers of earth">
+    <defs><linearGradient id="dome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4f6ff"/><stop offset="1" stop-color="#4fc4e6"/></linearGradient>
+    <linearGradient id="bit" x1="0" x2="1"><stop offset="0" stop-color="#cfd3d8"/><stop offset="1" stop-color="#6c727a"/></linearGradient></defs>
+    <g fill="#e8915a" stroke="#3a2a1c" stroke-width="2"><path d="M60 170l12 15-12 15-12-15z"/><path d="M82 196l7 9-7 9-7-9z"/><path d="M330 250l12 15-12 15-12-15z"/></g>
+    <path d="M310 120l10 13-10 13-10-13z" fill="#7fe3ff" stroke="#3a2a1c" stroke-width="2"/>
+    <path d="M170 166 h60 l-30 62z" fill="url(#bit)" stroke="#1c1c1c" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M178 182 h44 M186 198 h28 M193 214 h14" stroke="#1c1c1c" stroke-width="3"/>
+    <rect x="132" y="138" width="136" height="32" rx="14" fill="#2b2e34" stroke="#1c1c1c" stroke-width="4"/>
+    <g fill="#8a8f96" stroke="#1c1c1c" stroke-width="3"><circle cx="152" cy="154" r="8"/><circle cx="180" cy="154" r="8"/><circle cx="208" cy="154" r="8"/><circle cx="236" cy="154" r="8"/></g>
+    <path d="M122 90 q0-18 18-18 h120 q18 0 18 18 v40 q0 12-12 12 h-132 q-12 0-12-12z" fill="#ffd23a" stroke="#1c1c1c" stroke-width="4"/>
+    <path d="M126 120 h148 v10 q0 10-10 10 h-128 q-10 0-10-10z" fill="#e6a42a"/>
+    <path d="M140 78 h120" stroke="#fff3a8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M162 74 q0-46 38-46 q38 0 38 46z" fill="url(#dome)" stroke="#1c1c1c" stroke-width="4"/>
+    <path d="M180 62 q2-18 18-24" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".8"/>
+    <rect x="244" y="44" width="12" height="32" rx="3" fill="#2b2e34" stroke="#1c1c1c" stroke-width="3"/>
+    <circle cx="272" cy="106" r="7" fill="#ff5a4a" stroke="#1c1c1c" stroke-width="3"/>
+  </svg>
+</div></section>
+<div class="hz"></div>
+
+<section id="play" class="band l1"><div class="in">
+  <h2>Dig, haul, upgrade, repeat</h2>
+  <p class="lede">Pilot a little mining pod down through the crust, haul ore back up, and turn it into bigger, better gear. Watch your fuel and your hull, because the trip home counts too.</p>
+  <div class="shots">
+    <figure><img src="../img/shot-dig-ore.jpg" alt="The drill pod at the end of a tunnel, pointing at a vein of copper ore" loading="lazy"><figcaption>Dig for ore</figcaption></figure>
+    <figure><img src="../img/shot-upgrade.jpg" alt="The drill pod parked at the Upgrades shop in town" loading="lazy"><figcaption>Upgrade your rig</figcaption></figure>
+    <figure><img src="../img/shot-go-deeper.jpg" alt="An upgraded drill pod drilling straight down toward silver ore" loading="lazy"><figcaption>Go deeper</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band l2"><div class="in legend">
+  <div class="gauge" aria-hidden="true"><i style="top:0" data-m="0 m"></i><i style="top:25%" data-m="1 km"></i><i style="top:50%" data-m="2 km"></i><i style="top:75%" data-m="3 km"></i><i style="top:calc(100% - 2px)" data-m="4 km"></i><u></u></div>
+  <div>
+    <h2>Something's down there</h2>
+    <p class="lede">Legend says a relic rests at the very heart of the world. The deeper you go, the stranger the radio chatter gets. How far will you dig to find out?</p>
+    <ul class="facts">
+      <li><b>No ads.</b> Not one.</li>
+      <li><b>Easy to pick up.</b> Four directions and a drill.</li>
+      <li><b>Room to explore.</b> Layer after layer, each one harder than the last.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="crew" class="band l3"><div class="in">
+  <h2>Meet the crew</h2>
+  <p class="lede">Mission Control keeps you company on the radio, the town keeps your rig running, and a few odd characters turn up along the way.</p>
+  <div class="crew">
+    <figure><img src="../img/crew-wren.png" alt="Echo at her desk with a headset"><figcaption><b>Echo</b><span>Mission Control</span>Never leaves the radio, never seems to sleep, and always knows how much fuel you have left.</figcaption></figure>
+    <figure><img src="../img/crew-tomas.png" alt="Rivet, a bearded miner in a hard hat"><figcaption><b>Rivet</b><span>Engineer</span>Has fixed every machine in town at least twice and complains about all of them. Bring him ore and he pays you in blueprints.</figcaption></figure>
+    <figure><img src="../img/crew-mole.png" alt="Dibble, a mole with a miner's lamp"><figcaption><b>Dibble</b><span>Mole ambassador</span>Speaks fluent mole and pretty good human. Stay on his good side and the whole city will trade with you.</figcaption></figure>
+    <figure><img src="../img/crew-sprocket.png" alt="Sprocket, a wild-haired inventor in goggles"><figcaption><b>Sprocket</b><span>Inventor</span>Builds strange machines, talks a mile a minute, and has never once read the manual.</figcaption></figure>
+    <figure><img src="../img/crew-ledger.png" alt="Ledger, a mole in a top hat and spectacles"><figcaption><b>Ledger</b><span>Mole banker</span>Wears a top hat underground and never loses track of a coin. Your money is safe with Ledger. Probably.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="support" class="band l4"><div class="in">
+  <h2>Support</h2>
+  <p>Found a bug or have a question? Email <a href="mailto:support@coolcalfstudios.com">support@coolcalfstudios.com</a> and a real person will get back to you. Read our <a href="../privacy/">privacy policy</a>.</p>
+</div></section>
+
+<div class="hz"></div>
+<footer class="band"><div class="in">
+  <a class="home" href="../"><img src="../img/calf-sticker.svg" alt="">A Cool Calf Studios game</a>
   <p class="small">Cool Calf Studios is a brand of Cool Calf LLC · Iowa · © 2026 Cool Calf LLC</p>
 </div></footer>
 </body>

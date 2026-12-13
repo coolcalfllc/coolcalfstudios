@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cool Calf Studios</title>
-<meta name="claude:search" content="Website for Cool Calf Studios, a small game studio. A home page with the Cool Calf mascot, a feature on the game Deep Driller, a contact address and a privacy policy. Black, cream and teal design with bold headlines.">
-<meta name="description" content="Small studio. Big fun. Games, books, tools and handmade woodwork from an Iowa farm.">
+<meta name="claude:search" content="Website for Cool Calf Studios, a one-person game studio. A home page with the Cool Calf mascot, a feature on the game Deep Driller with screenshots, an about section, a contact address and a privacy policy. Black, cream and teal design with bold headlines; the game feature uses the game's own dark earth and amber look.">
+<meta name="description" content="Small studio. Big fun. Fun-first games from a small Iowa studio. Our first game, Deep Driller, is coming soon to iPhone.">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -17,36 +18,47 @@
 <div class="hero"><div class="wrap">
   <div>
     <h1>Small studio.<br>Big fun.</h1>
-    <p>Games, books, tools and handmade woodwork from an Iowa farm.</p>
-    <a class="cc-button" href="deep-driller/">Meet Deep Driller</a><a class="cc-button cc-button--outline" href="#work">Our work</a>
+    <p>Fun-first games from a small Iowa studio.</p>
+    <a class="cc-button" href="deep-driller/">Meet Deep Driller</a><a class="cc-button cc-button--outline" href="#about">About us</a>
   </div>
   <img class="mascot" src="img/calf.svg" alt="The Cool Calf mascot: a calf in sunglasses">
 </div></div>
-<main class="wrap">
-  <div class="cards" id="work">
-    <a class="cc-card" href="deep-driller/"><div class="bar teal"></div><div class="body"><span class="cc-label">Games</span><h3>Deep Driller</h3><p>Dig 4 km down.</p></div></a>
-    <div class="cc-card"><div class="bar rust"></div><div class="body"><span class="cc-label">Books</span><h3>Coming soon</h3><p>Cool Calf Publishing</p></div></div>
-    <div class="cc-card"><div class="bar sun"></div><div class="body"><span class="cc-label">Woodworking</span><h3>Coming soon</h3><p>Made by hand</p></div></div>
-  </div>
-
-  <div class="feature">
-    <img src="img/deep-driller-cast.png" alt="Characters from Deep Driller: a radio operator, a bearded miner, a mole with a headlamp, a drilling robot, and a mole banker in a top hat">
-    <div class="body">
-      <span class="cc-label badge">Coming soon to iPhone</span>
-      <h2>Deep Driller</h2>
-      <p>Pilot your drill pod deep underground, dig up ore and gems, and sell your haul in town to upgrade for the next run. Keep an eye on your fuel and hull, and meet a cast of odd characters along the way.</p>
-      <a class="cc-button" href="deep-driller/">About the game</a>
+<div class="dd-band"><div class="wrap">
+    <div class="dd-card">
+      <div class="dd-hz"></div>
+      <div class="dd-body">
+        <span class="dd-soon">Coming soon to iPhone</span>
+        <h2 class="dd-word">DEEP DRILLER</h2>
+        <p>Pilot your drill pod deep underground, dig up ore and gems, and sell your haul in town to upgrade for the next run. Keep an eye on your fuel and hull, and meet a cast of odd characters along the way.</p>
+        <div class="shots">
+          <figure><img src="img/shot-dig-ore.jpg" alt="The drill pod at the end of a tunnel, pointing at a vein of copper ore" loading="lazy"><figcaption>Dig for ore</figcaption></figure>
+          <figure><img src="img/shot-upgrade.jpg" alt="The drill pod parked at the Upgrades shop in town" loading="lazy"><figcaption>Upgrade your rig</figcaption></figure>
+          <figure><img src="img/shot-go-deeper.jpg" alt="An upgraded drill pod drilling straight down toward silver ore" loading="lazy"><figcaption>Go deeper</figcaption></figure>
+        </div>
+        <a class="dd-btn" href="deep-driller/">About the game</a><span class="dd-store" title="The App Store link goes here once the listing is live">App Store · coming soon</span>
+      </div>
     </div>
-  </div>
+</div></div>
+<main class="wrap">
+  <section id="about" class="about">
+    <span class="cc-label">About the studio</span>
+    <h2>Games that feel like a relief</h2>
+    <p>Cool Calf Studios is a one-person game studio in Iowa. The goal is simple: when you sit down to play, it should feel like a relief. Nothing gets in your way, it makes sense from the first minute, and there's always something you haven't figured out yet. Deep Driller is the first.</p>
+    <ul class="points">
+      <li><b>No ads.</b> No ads, and no tracking. See our <a href="privacy/">privacy policy</a>.</li>
+      <li><b>Easy to pick up.</b> Simple controls and a clear goal from the first minute.</li>
+      <li><b>A little mystery.</b> Every game keeps a few secrets for you to find.</li>
+    </ul>
+  </section>
 
   <section id="contact">
     <span class="cc-label">Contact</span>
     <h2>Say hello</h2>
-    <p>Questions, feedback or support: <a href="mailto:support@coolcalfstudios.com">support@coolcalfstudios.com</a></p>
+    <p>Questions, feedback or support: <a href="mailto:support@coolcalfstudios.com">support@coolcalfstudios.com</a>. A real person reads every message.</p>
   </section>
 </main>
 <footer><div class="wrap">
-  <a class="brand" href="./"><img src="./img/calf.svg" alt="" style="height:36px"><span class="wordmark"><b>COOL CALF</b><i>STUDIOS</i></span></a>
+  <a class="brand" href="./"><img src="./img/calf-sticker.svg" alt=""><span class="wordmark"><b>COOL CALF</b><i>STUDIOS</i></span></a>
   <div class="links"><a href="./deep-driller/">Deep Driller</a><a href="./privacy/">Privacy</a><a href="mailto:support@coolcalfstudios.com">Support</a></div>
   <p class="small">Cool Calf Studios is a brand of Cool Calf LLC · Iowa · © 2026 Cool Calf LLC</p>
 </div></footer>

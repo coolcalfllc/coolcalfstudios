@@ -62,6 +62,7 @@ section h2{font-size:30px;margin:32px 0 8px}
 
 /* Footer */
 footer{background:var(--cc-ink);color:#fff;margin-top:56px}
+footer .brand img{height:46px}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:32px;padding-bottom:36px}
 footer .brand{color:#fff}
 footer a{color:#fff}
@@ -78,3 +79,30 @@ footer .small{width:100%;font-family:var(--cc-font-mono);font-size:12px;letter-s
   .brand img{height:36px}
 }
 @media (max-width:420px){nav a:not(.keep){display:none}}
+
+/* Coming soon badge: keep iPhone's capitals */
+.badge{text-transform:none;letter-spacing:.04em}
+
+/* Deep Driller feature: the game's own look, on the plain page */
+.dd-band{background:var(--cc-paper);padding:clamp(28px,5vw,56px) 0;margin-bottom:28px}
+.dd-card{background:linear-gradient(#5a3d22,#3a2a1c 55%,#1f150d);color:#fff3dc;border:3px solid #1c1c1c;border-radius:var(--cc-radius-card);overflow:hidden}
+.dd-hz{height:12px;background:repeating-linear-gradient(-45deg,#ffc53d 0 12px,#1c1c1c 12px 24px)}
+.dd-body{padding:22px 24px 26px}
+.dd-body p{color:#f1e2c6;max-width:62ch}
+.dd-soon{display:inline-block;font:700 13px 'Chakra Petch',sans-serif;letter-spacing:.04em;background:#ffc53d;color:#1c1c1c;border-radius:999px;padding:3px 12px}
+.dd-word{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:clamp(36px,6vw,52px);line-height:1;color:#ffc53d;text-shadow:0 4px 0 #8a4f12;margin:12px 0 12px;letter-spacing:.01em}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border:2px solid #1c1c1c;border-radius:10px}
+.shots figcaption{margin-top:8px;font:700 15px 'Chakra Petch',sans-serif;color:#ffc53d}
+.dd-btn{display:inline-block;background:#ffc53d;color:#1c1c1c;font:700 16px 'Chakra Petch',sans-serif;border-radius:999px;padding:10px 22px;box-shadow:0 3px 0 #8a4f12;text-decoration:none;margin:0 10px 10px 0}
+.dd-store{display:inline-block;font:600 14px 'Chakra Petch',sans-serif;color:#fff3dc;border:2px dashed #fff3dc;border-radius:999px;padding:8px 18px;vertical-align:top}
+
+/* About */
+.about{background:var(--cc-cream);border-radius:var(--cc-radius-card);padding:8px 28px 22px;margin:8px 0}
+.about h2{margin-top:10px}
+.points{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.points li{border-top:4px solid var(--cc-teal);padding-top:10px;font-size:15px}
+.points li:nth-child(2){border-color:var(--cc-rust)}.points li:nth-child(3){border-color:var(--cc-sun)}
+.points b{display:block;font-weight:900;font-size:17px}
+@media (max-width:760px){.shots{gap:8px}.shots figcaption{font-size:13px}.points{grid-template-columns:1fr}.about{padding:4px 18px 18px}.dd-body{padding:18px 16px 20px}}

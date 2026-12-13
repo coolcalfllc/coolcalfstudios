@@ -1,0 +1,74 @@
+/* Deep Driller page, from the Deep Driller brand guide (December 2026) */
+:root{--amber:#ffc53d;--pod:#ffd23a;--burn:#8a4f12;--cream:#fff3dc;--soil:#8a6a3a;--crust:#5a3d22;--deep:#3a2a1c;--core:#1f150d;--steel:#1c1c1c;--chip:rgba(24,15,9,.78)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--core);color:var(--cream);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--amber)}
+img{max-width:100%;display:block}
+.in{max-width:1080px;margin:0 auto;padding:0 24px}
+h2{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--amber);text-shadow:0 3px 0 var(--burn);margin:0 0 12px}
+.lede{color:#efdfc2;max-width:62ch}
+.band{padding:clamp(36px,5vw,64px) 0;background:var(--crust)}
+.band.deep{background:var(--deep)}
+/* Each section a layer deeper, darker as you scroll */
+.band.l1{background:#4a3320}.band.l2{background:var(--deep)}.band.l3{background:#2a1d12}.band.l4{background:var(--core)}
+.hz{height:16px;background:repeating-linear-gradient(-45deg,var(--amber) 0 14px,var(--steel) 14px 28px)}
+
+/* Top bar */
+.bar{background:var(--steel)}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.mini{font:700 20px 'Chakra Petch',sans-serif;color:var(--amber);text-decoration:none;text-shadow:0 2px 0 var(--burn)}
+.bar nav{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px}
+.bar nav a{color:var(--cream);text-decoration:none;font-weight:600;font-size:15px}
+.bar nav a:hover{color:var(--amber)}
+.home{display:inline-flex;align-items:center;gap:8px;color:var(--cream);text-decoration:none;font-weight:600}
+.home img{height:30px}
+
+/* Hero: sunny surface into the earth */
+.hero{background:linear-gradient(#f4c56a 0 28%,#e9b55c 28% 29%,var(--soil) 29% 50%,var(--crust) 50% 75%,var(--deep) 75%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding-top:48px;padding-bottom:48px}
+.soon{display:inline-block;font:700 14px 'Chakra Petch',sans-serif;letter-spacing:.04em;background:var(--steel);color:var(--amber);border-radius:999px;padding:4px 14px}
+.word{font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:clamp(52px,9vw,100px);line-height:.92;color:var(--amber);text-shadow:0 5px 0 var(--burn),0 10px 22px rgba(0,0,0,.4);margin:14px 0 0}
+.tag{font:600 clamp(18px,2.4vw,23px)/1.3 'Chakra Petch',sans-serif;color:var(--cream);text-shadow:0 2px 0 rgba(0,0,0,.5);margin:16px 0 20px}
+.btn{display:inline-block;background:var(--amber);color:var(--steel);font:700 16px 'Chakra Petch',sans-serif;border-radius:999px;padding:11px 24px;box-shadow:0 3px 0 var(--burn);text-decoration:none;margin:0 10px 10px 0}
+.store{display:inline-block;font:600 15px 'Chakra Petch',sans-serif;color:var(--cream);border:2px dashed var(--cream);border-radius:999px;padding:9px 18px;vertical-align:top}
+.hero svg{width:100%;height:auto;max-height:360px}
+
+/* Screenshots */
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.shots figure{margin:0}
+.shots img{border:3px solid var(--steel);border-radius:12px}
+.shots figcaption{margin-top:10px;font:700 18px 'Chakra Petch',sans-serif;color:var(--amber)}
+
+/* Depth gauge and the mystery */
+.legend{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px 90px;align-items:stretch}
+.gauge{width:56px;border-radius:12px;background:linear-gradient(var(--soil),var(--crust) 35%,#2c1f14 70%,#000);border:3px solid var(--steel);position:relative;min-height:280px}
+.gauge i{position:absolute;left:0;right:0;border-top:2px solid rgba(255,243,220,.5)}
+.gauge i::after{content:attr(data-m);position:absolute;left:66px;top:-11px;font:500 14px 'Chakra Petch',sans-serif;color:#e8d2a8;white-space:nowrap}
+.gauge u{position:absolute;left:-10px;right:-10px;height:10px;background:var(--amber);border-radius:5px;box-shadow:0 3px 0 var(--burn);top:62%}
+.facts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.facts li{background:var(--chip);border:2px solid #4a3522;border-radius:12px;padding:10px 14px}
+.facts b{font-family:'Chakra Petch',sans-serif;color:var(--amber);margin-right:6px}
+
+/* The crew */
+.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:22px}
+.crew figure{margin:0;background:var(--chip);border:2px solid #4a3522;border-radius:14px;padding:12px;display:flex;flex-direction:column}
+.crew img{border-radius:10px;background:var(--steel);width:100%;aspect-ratio:1}
+.crew figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:#efdfc2}
+.crew b{display:block;font:700 20px 'Chakra Petch',sans-serif;color:var(--amber)}
+.crew span{display:block;font:600 13px 'Chakra Petch',sans-serif;letter-spacing:.04em;color:#c9b38c;margin-bottom:6px}
+
+footer{background:#0f0a06;padding:28px 0}
+footer .in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+footer .home img{height:40px}
+.small{margin:0;font-size:13px;color:#b8a688}
+
+@media (max-width:1000px){.crew{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){
+  .hero .in{grid-template-columns:1fr;padding-top:32px}
+  .hero svg{max-height:220px}
+  .crew{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .shots{gap:8px}.shots figcaption{font-size:14px}
+  .legend{grid-template-columns:1fr}.gauge{display:none}
+  .bar nav a:not(.home){display:none}
+}
